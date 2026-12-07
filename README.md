@@ -4,6 +4,10 @@
 
 Reference-based genotype assignment for Asian H5 avian influenza viruses in clade 2.3.4.4b, group G2.
 
+## FastTree phylogenies
+
+The FastTree phylogenies are available as [a ZIP archive of Newick files](phylogenies/fasttree.zip). The archive contains 14 trees: PB2, PB1, PA, HA, NP, N1, N2, N3, N5, N6, N9, M, and separate NS allele A and allele B trees. Extract the archive to view the trees in FigTree or another Newick-compatible tree viewer.
+
 ## Overview
 
 GenoFLU-Asia is a genotyping tool designed to support the standardized classification of clade 2.3.4.4b H5 avian influenza viruses circulating in Asia. These viruses exhibit highly diverse genomic constellations that differ substantially from those circulating in other regions. Consequently, existing genotyping tools, such as GenoFLU and Genin2, may not adequately classify many Asian viruses. Differences in genotype nomenclature among countries and institutions further complicate comparisons, highlighting the need for a harmonized genotyping framework for Asia.
