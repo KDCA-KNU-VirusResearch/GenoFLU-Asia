@@ -40,7 +40,7 @@ Correspondence between GenoFLU-Asia genotypes and previously reported designatio
 [Search and filter on the website](https://kdca-knu-virusresearch.github.io/GenoFLU-Asia/comparison.html)
 
 <details>
-<summary>View the full genotype comparison table (66 genotypes)</summary>
+<summary>View the full genotype comparison table (67 genotypes)</summary>
 
 | GenoFLU-Asia | Previously reported designation | Reference |
 | --- | --- | --- |
@@ -52,6 +52,7 @@ Correspondence between GenoFLU-Asia genotypes and previously reported designatio
 | AS-a.3.2(N6) | G07 | [Yang Kang et al., 2025](https://doi.org/10.1128/jvi.01145-24)<br>Yang Kang et al. (2025). Genetic diversity of highly pathogenic avian influenza H5N6 and H5N8 viruses in poultry markets in Guangdong, China, 2020-2022. Journal of Virology. |
 | AS-a.3.2(N6) | N6.1 | [Zhang Xinkui et al., 2025](https://doi.org/10.1080/22221751.2025.2502005)<br>Zhang Xinkui et al. (2025). Unique phenomenon of H5 highly pathogenic avian influenza virus in China: co-circulation of Clade 2.3.4.4b H5N1 and H5N6 results in diversity of H5 Virus. Emerging Microbes &amp; Infections. |
 | AS-a.4(N6) | G6 | [Gu Wenli et al., 2022](https://doi.org/10.1080/22221751.2022.2063076)<br>Gu Wenli et al. (2022). Novel H5N6 reassortants bearing the clade 2.3.4.4b HA gene of H5N8 virus have been detected in poultry and caused multiple human infections in China. Emerging Microbes &amp; Infections. |
+| AS-a.5(N5) | G2a-2 | [Takadate Yoshihiro et al., 2026](https://doi.org/10.1128/spectrum.00293-26)<br>Takadate Yoshihiro et al. (2026). High pathogenicity avian influenza A (H5N1) viruses isolated from poultry and wild birds in Japan during the 2024–2025 season. Microbiology Spectrum. |
 | AS-b.1 | G2b-1 | [Takadate Yoshihiro et al., 2024](https://doi.org/10.1016/j.virusres.2024.199425)<br>Takadate Yoshihiro et al. (2024). Genetic diversity of H5N1 and H5N2 high pathogenicity avian influenza viruses isolated from poultry in Japan during the winter of 2022–2023. Virus Research. |
 | AS-b.1 | V | [Hew Lim Yik et al., 2024](https://doi.org/10.1155/2024/1199876)<br>Hew Lim Yik et al. (2024). Continuous Introduction of H5 High Pathogenicity Avian Influenza Viruses in Hokkaido, Japan: Characterization of Viruses Isolated in Winter 2022–2023 and Early Winter 2023–2024. Transboundary and Emerging Diseases. |
 | AS-b.1 | G7 | [Cui Pengfei et al., 2022](https://doi.org/10.1080/22221751.2022.2088407)<br>Cui Pengfei et al. (2022). Global dissemination of H5N1 influenza viruses bearing the clade 2.3.4.4b HA gene and biologic analysis of the ones detected in China. Emerging Microbes &amp; Infections. |
