@@ -1,5 +1,7 @@
 # GenoFLU-Asia
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25038343.svg)](https://doi.org/10.5281/zenodo.25038343)
+
 [Documentation website](https://kdca-knu-virusresearch.github.io/GenoFLU-Asia/) · [GitHub repository](https://github.com/KDCA-KNU-VirusResearch/GenoFLU-Asia)
 
 Reference-based genotype assignment for Asian H5 avian influenza viruses in clade 2.3.4.4b, group G2.
@@ -443,5 +445,5 @@ Developed in collaboration with the **Korea Disease Control and Prevention Agenc
 
 - **Software:** based on USDA-VS/GenoFLU; the upstream GPL-3.0 license is included in [LICENSE](LICENSE). This adaptation adds Asia-specific reference sequences and genotype definitions, batch processing, and combined Excel output.
 - **Sequence data:** follow source-specific terms and acknowledgments, including GISAID where applicable.
-- **Citation:** cite the GenoFLU-Asia repository and the version or commit used; the study citation will be added when available. Software citation metadata is provided in `CITATION.cff`.
+- **Software citation:** Kim, J.-Y., Kim, D.-W., Lee, D.-W., Lee, Y.-J., & Kwon, J.-H. (2026). GenoFLU-Asia (v1.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25038343](https://doi.org/10.5281/zenodo.25038343). The study citation will be added when available. Software citation metadata is provided in `CITATION.cff`.
 - **Upstream publication:** Youk S, et al. (2023). H5N1 highly pathogenic avian influenza clade 2.3.4.4b in wild and domestic birds: Introductions into the United States and reassortments, December 2021–April 2022. *Virology* 587:109860. [doi:10.1016/j.virol.2023.109860](https://doi.org/10.1016/j.virol.2023.109860).

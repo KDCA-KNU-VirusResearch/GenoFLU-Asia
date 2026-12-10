@@ -25,3 +25,4 @@ repository-code: "https://github.com/KDCA-KNU-VirusResearch/GenoFLU-Asia"
 url: "https://kdca-knu-virusresearch.github.io/GenoFLU-Asia/"
 license: GPL-3.0-only
 version: "1.0"
+doi: "10.5281/zenodo.25038343"
