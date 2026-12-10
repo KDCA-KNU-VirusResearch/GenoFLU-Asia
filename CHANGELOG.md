@@ -1,5 +1,13 @@
 # Update history
 
+## Reference database update — 2026-12-10
+
+- Updated all eight reference FASTA files and `genotype_key_asia.xlsx`: 147 genotype definitions and 699 reference sequences.
+- Confirmed that every segment-group identifier required by the genotype definitions is present in the FASTA references, with no duplicate eight-segment constellations.
+- Updated minor-to-major assignments include AS-minor48 → AS-c.1.4, AS-minor68 → AS-d.2, AS-minor79 → AS-c.2.2.3.1, and AS-minor82 → AS-c.5.1. The updated definitions also use AS-c.2.2.4 for the constellation previously provisionally labelled AS-minor93 in the update draft.
+- Validation: processed 309 viruses (2,472 sequences). Of 304 viruses in the manual comparison table, 300 were assigned and agreed with manual classification after correcting two manual-table naming errors. Four remained unassigned because at least one segment had BLAST identity below 97%. Five additional input viruses were outside that comparison table.
+- Software remains v1.0; the reference database is identified by update date 2026-12-10. The Zenodo v1.0 archive (DOI: 10.5281/zenodo.25038343) preserves the earlier database and is unchanged. For analyses using this update, also report this database date and the Git commit used.
+
 ## Reference database update — 2026-10-06
 
 - Replaced the eight reference FASTA files and `genotype_key_asia.xlsx` with the supplied October 2026 dataset.
@@ -20,4 +28,4 @@ Current documentation baseline for GenoFLU-Asia and its bundled reference databa
 
 Each genotype update will include a version and release date, a summary of reference changes, and a record of renamed or reclassified genotypes. For minor-to-major changes, the document will list the previous minor name, the new major name, the reason for the change, and the affected eight-segment combination. This will allow users to relate results produced with different database versions.
 
-No minor-to-major conversion list is published in this baseline; mappings will be provided with the corresponding updates.
+Minor-to-major changes are recorded in the dated updates above.

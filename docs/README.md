@@ -14,7 +14,7 @@ GenoFLU-Asia was developed based on the USDA-VS/GenoFLU program through a collab
 
 GenoFLU-Asia uses BLAST-based sequence comparisons to assign each genomic segment to a segment group and determines the viral genotype based on the resulting eight-segment constellation. The tool supports batch analysis of multiple viruses provided in FASTA format and compiles all assignment results into a single Excel workbook. It thereby provides a consistent and efficient approach to genotype assignment and genomic surveillance of clade 2.3.4.4b H5 viruses across Asia.
 
-Current version: v1.0. The reference sequences and genotype definitions require regular updates as additional viruses are reported. Future updates will document changes to genotype names and minor-to-major reclassifications. See [Update history](https://github.com/KDCA-KNU-VirusResearch/GenoFLU-Asia/blob/main/CHANGELOG.md).
+Current software version: v1.0. Reference database update: **2026-12-10** (147 genotype definitions; 699 reference sequences). The reference sequences and genotype definitions require regular updates as additional viruses are reported. Future updates will document changes to genotype names and minor-to-major reclassifications. See [Update history](https://github.com/KDCA-KNU-VirusResearch/GenoFLU-Asia/blob/main/CHANGELOG.md).
 
 ## Genotype classification and nomenclature
 
@@ -445,5 +445,5 @@ Developed in collaboration with the **Korea Disease Control and Prevention Agenc
 
 - **Software:** based on USDA-VS/GenoFLU; the upstream GPL-3.0 license is included in [LICENSE](LICENSE). This adaptation adds Asia-specific reference sequences and genotype definitions, batch processing, and combined Excel output.
 - **Sequence data:** follow source-specific terms and acknowledgments, including GISAID where applicable.
-- **Software citation:** Kim, J.-Y., Kim, D.-W., Lee, D.-W., Lee, Y.-J., & Kwon, J.-H. (2026). GenoFLU-Asia (v1.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25038343](https://doi.org/10.5281/zenodo.25038343). The study citation will be added when available. Software citation metadata is provided in `CITATION.cff`.
+- **Software citation:** Kim, J.-Y., Kim, D.-W., Lee, D.-W., Lee, Y.-J., & Kwon, J.-H. (2026). GenoFLU-Asia (v1.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25038343](https://doi.org/10.5281/zenodo.25038343). The DOI archives the original v1.0 database; for later database updates, also report the database date and Git commit used. The study citation will be added when available. Software citation metadata is provided in `CITATION.cff`.
 - **Upstream publication:** Youk S, et al. (2023). H5N1 highly pathogenic avian influenza clade 2.3.4.4b in wild and domestic birds: Introductions into the United States and reassortments, December 2021–April 2022. *Virology* 587:109860. [doi:10.1016/j.virol.2023.109860](https://doi.org/10.1016/j.virol.2023.109860).
