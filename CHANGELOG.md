@@ -1,8 +1,8 @@
 # Update history
 
-## Reference dataset v2.0
+## Reference dataset v2.0 — 2026-12-29
 
-On 2026-12-29, we introduced separate version numbers for the software (v1.0) and the reference dataset (v2.0). This documentation update leaves the data files from 2026-12-10 unchanged.
+The updated dataset contains **160 genotype definitions** and **580 reference sequences**. GenoFLU-Asia software remains at **v1.0**. [Dataset commit 8259628](https://github.com/KDCA-KNU-VirusResearch/GenoFLU-Asia/commit/82596285280eef51e51b33cb0e5ff229a844aade).
 
 ## Reference database update — 2026-12-10
 

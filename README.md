@@ -8,7 +8,7 @@ Reference-based genotype assignment for Asian H5 avian influenza viruses in clad
 
 **Software v1.0** · **Reference dataset v2.0** · [Update history](CHANGELOG.md)
 
-The repository currently includes the reference dataset dated **2026-12-10**, with 147 genotype definitions and 699 reference sequences.
+The reference dataset dated **2026-12-29** contains 160 genotype definitions and 580 reference sequences.
 
 ## FastTree phylogenies
 

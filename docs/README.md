@@ -8,7 +8,11 @@ Reference-based genotype assignment for Asian H5 avian influenza viruses in clad
 
 **Software v1.0** · **Reference dataset v2.0** · [Update history](https://github.com/KDCA-KNU-VirusResearch/GenoFLU-Asia/blob/main/CHANGELOG.md)
 
-The repository currently includes the reference dataset dated **2026-12-10**, with 147 genotype definitions and 699 reference sequences.
+The reference dataset dated **2026-12-29** contains 160 genotype definitions and 580 reference sequences.
+
+## FastTree phylogenies
+
+The FastTree phylogenies are available as [a ZIP archive of Newick files](https://raw.githubusercontent.com/KDCA-KNU-VirusResearch/GenoFLU-Asia/main/phylogenies/fasttree.zip). The archive contains 14 trees: PB2, PB1, PA, HA, NP, N1, N2, N3, N5, N6, N9, M, and separate NS allele A and allele B trees. Extract the archive to view the trees in FigTree or another Newick-compatible tree viewer.
 
 ## Overview
 
