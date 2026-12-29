@@ -1,5 +1,9 @@
 # Update history
 
+## Reference dataset v2.0 (in preparation)
+
+On 2026-12-29, we adopted separate version numbers for the software and reference dataset. The software remains at v1.0. We reserved v2.0 for the next reference dataset. The repository still contains the 2026-12-10 dataset.
+
 ## Reference database update — 2026-12-10
 
 - Updated all eight reference FASTA files and `genotype_key_asia.xlsx`: 147 genotype definitions and 699 reference sequences.
@@ -15,9 +19,9 @@
 - All 10 bundled example viruses were assigned successfully.
 - Software version remains v1.0; this is a reference database update.
 
-## v1.0 — Current version
+## Software v1.0 and reference dataset v1.0
 
-Current documentation baseline for GenoFLU-Asia and its bundled reference database.
+The [Zenodo archive](https://doi.org/10.5281/zenodo.25038343) preserves GenoFLU-Asia software v1.0 and the original reference dataset v1.0.
 
 - Genotype names and eight-segment combinations are provided in `dependencies/genotype_key_asia.xlsx`.
 - Reference sequences and genotype definitions will be updated as additional viruses are reported.

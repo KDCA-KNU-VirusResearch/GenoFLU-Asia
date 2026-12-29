@@ -33,3 +33,9 @@ footer.home-footer{flex-wrap:wrap}footer.home-footer .footer-institutions{order:
 .footer-institution{display:flex;align-items:center;gap:10px;min-width:0;font-size:12px;line-height:1.5;color:var(--gray)}.footer-institution img{width:36px;height:36px;object-fit:contain;flex-shrink:0}
 @media(max-width:720px){footer.home-footer .footer-institutions{gap:16px}.footer-institution{font-size:11px;gap:8px}.footer-institution img{width:30px;height:30px}}
 .hero-home .github-button{border:1px solid var(--teal);color:var(--teal);background:white}.hero-home .github-button:hover{background:var(--teal);color:white}
+
+/* Homepage: separate the software DOI from the dataset status. */
+.version-links{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:28px;font-size:14px;color:var(--gray)}
+.version-links strong{display:block;color:var(--teal);font-size:16px}
+.version-links a:is(:hover,:focus-visible) strong{text-decoration:underline;text-underline-offset:3px}
+.version-links + .scope{margin-top:22px}

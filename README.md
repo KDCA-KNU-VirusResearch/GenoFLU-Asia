@@ -6,6 +6,10 @@
 
 Reference-based genotype assignment for Asian H5 avian influenza viruses in clade 2.3.4.4b, group G2.
 
+**Software v1.0** · **Reference dataset v2.0** (in preparation) · [Update history](CHANGELOG.md)
+
+The repository currently includes the reference dataset dated **2026-12-10**, with 147 genotype definitions and 699 reference sequences.
+
 ## FastTree phylogenies
 
 The FastTree phylogenies are available as [a ZIP archive of Newick files](phylogenies/fasttree.zip). The archive contains 14 trees: PB2, PB1, PA, HA, NP, N1, N2, N3, N5, N6, N9, M, and separate NS allele A and allele B trees. Extract the archive to view the trees in FigTree or another Newick-compatible tree viewer.
@@ -18,7 +22,7 @@ GenoFLU-Asia was developed based on the USDA-VS/GenoFLU program through a collab
 
 GenoFLU-Asia uses BLAST-based sequence comparisons to assign each genomic segment to a segment group and determines the viral genotype based on the resulting eight-segment constellation. The tool supports batch analysis of multiple viruses provided in FASTA format and compiles all assignment results into a single Excel workbook. It thereby provides a consistent and efficient approach to genotype assignment and genomic surveillance of clade 2.3.4.4b H5 viruses across Asia.
 
-Current software version: v1.0. Reference database update: **2026-12-10** (147 genotype definitions; 699 reference sequences). The reference sequences and genotype definitions require regular updates as additional viruses are reported. Future updates will document changes to genotype names and minor-to-major reclassifications. See [Update history](CHANGELOG.md).
+The software and reference dataset have separate version numbers. We update the reference dataset as additional viruses are reported and document changes to genotype names, including minor-to-major reclassifications.
 
 ## Genotype classification and nomenclature
 
@@ -449,5 +453,5 @@ Developed in collaboration with the **Korea Disease Control and Prevention Agenc
 
 - **Software:** based on USDA-VS/GenoFLU; the upstream GPL-3.0 license is included in [LICENSE](LICENSE). This adaptation adds Asia-specific reference sequences and genotype definitions, batch processing, and combined Excel output.
 - **Sequence data:** follow source-specific terms and acknowledgments, including GISAID where applicable.
-- **Software citation:** Kim, J.-Y., Kim, D.-W., Lee, D.-W., Lee, Y.-J., & Kwon, J.-H. (2026). GenoFLU-Asia (v1.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25038343](https://doi.org/10.5281/zenodo.25038343). The DOI archives the original v1.0 database; for later database updates, also report the database date and Git commit used. The study citation will be added when available. Software citation metadata is provided in `CITATION.cff`.
+- **Software citation:** Kim, J.-Y., Kim, D.-W., Lee, D.-W., Lee, Y.-J., & Kwon, J.-H. (2026). GenoFLU-Asia (v1.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25038343](https://doi.org/10.5281/zenodo.25038343). The Zenodo archive preserves the original v1.0 reference dataset. For later datasets, report the dataset version or update date and the Git commit used. The study citation will be added when available. Software citation metadata is provided in `CITATION.cff`.
 - **Upstream publication:** Youk S, et al. (2023). H5N1 highly pathogenic avian influenza clade 2.3.4.4b in wild and domestic birds: Introductions into the United States and reassortments, December 2021–April 2022. *Virology* 587:109860. [doi:10.1016/j.virol.2023.109860](https://doi.org/10.1016/j.virol.2023.109860).
