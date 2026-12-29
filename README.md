@@ -6,7 +6,7 @@
 
 Reference-based genotype assignment for Asian H5 avian influenza viruses in clade 2.3.4.4b, group G2.
 
-**Software v1.0** · **Reference dataset v2.0** (in preparation) · [Update history](CHANGELOG.md)
+**Software v1.0** · **Reference dataset v2.0** · [Update history](CHANGELOG.md)
 
 The repository currently includes the reference dataset dated **2026-12-10**, with 147 genotype definitions and 699 reference sequences.
 

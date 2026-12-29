@@ -1,8 +1,8 @@
 # Update history
 
-## Reference dataset v2.0 (in preparation)
+## Reference dataset v2.0
 
-On 2026-12-29, we adopted separate version numbers for the software and reference dataset. The software remains at v1.0. We reserved v2.0 for the next reference dataset. The repository still contains the 2026-12-10 dataset.
+On 2026-12-29, we introduced separate version numbers for the software (v1.0) and the reference dataset (v2.0). This documentation update leaves the data files from 2026-12-10 unchanged.
 
 ## Reference database update — 2026-12-10
 
