@@ -24,6 +24,16 @@ GenoFLU-Asia uses BLAST-based sequence comparisons to assign each genomic segmen
 
 The software and reference dataset have separate version numbers. We update the reference dataset as additional viruses are reported and document changes to genotype names, including minor-to-major reclassifications.
 
+## Validation of genotype assignments
+
+The study compared automated genotype assignments with manually curated classifications based on phylogenetic analysis.
+
+- **Development dataset.** With the original reference dataset, GenoFLU-Asia matched the phylogenetic classifications for all 1,700 viruses (100%).
+- **Additional viruses.** Using the same reference dataset, GenoFLU-Asia assigned 636 of 768 additional viruses (82.8%) to previously defined genotypes. The remaining 132 (17.2%) were unassigned.
+- **Combined dataset.** After the reference update, automated assignments matched the phylogenetic classifications for all 2,468 viruses (100%).
+
+Both groups of viruses contributed to the updated classification, so the final comparison measures internal concordance.
+
 ## Genotype classification and nomenclature
 
 Major and minor designations reflect the number of viruses representing each genotype in the study dataset.
@@ -233,7 +243,7 @@ conda create -n genoflu-asia --override-channels -c conda-forge -c bioconda pyth
 - **`-n genoflu-asia`:** names the environment.
 - **Packages:** Python runs the code; pandas and openpyxl handle tables and Excel files; BLAST compares sequences.
 - **Confirmation:** if prompted with `Proceed ([y]/n)?`, review the installation list, enter `y`, and wait for installation to finish.
-- **Validation:** the release files were tested in the existing Ubuntu 24.04 Conda environment with BLAST 2.17.0, pandas 2.3.2, Biopython 1.85, and openpyxl 3.1.5. A test input containing 14,432 sequences from 1,804 virus IDs produced 1,804 result rows, matching the existing code. Repeated execution and Asia reference defaults were also checked.
+- Software tests used an existing Ubuntu 24.04 Conda environment with BLAST 2.17.0, pandas 2.3.2, Biopython 1.85, and openpyxl 3.1.5. See [Validation of genotype assignments](#validation-of-genotype-assignments) for results from the study of 2,468 viruses.
 
 - **Input-accounting regression:** Current input-accounting regression tests retained all expected results in two repeated 20-row batches (two 10-genotype files per run), retained no-hit viruses, and rejected malformed input without producing a workbook. These checks used the existing Linux/WSL environment; a fresh Conda solve was not performed.
 

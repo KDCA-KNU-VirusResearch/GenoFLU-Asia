@@ -27,7 +27,18 @@
 <section class="section overview" id="research"><div><p class="eyebrow">01 / THE RESEARCH</p><h2>A regional view.<br>A consistent language.</h2></div><div class="overviewtext"><p>GenoFLU-Asia is a genotyping tool designed to support the standardized classification of clade 2.3.4.4b H5 avian influenza viruses circulating in Asia. These viruses exhibit highly diverse genomic constellations that differ substantially from those circulating in other regions. Consequently, existing genotyping tools, such as GenoFLU and Genin2, may not adequately classify many Asian viruses. Differences in genotype nomenclature among countries and institutions further complicate comparisons, highlighting the need for a harmonized genotyping framework for Asia.</p>
 <p>GenoFLU-Asia was developed based on the USDA-VS/GenoFLU program through a collaboration between the Korea Disease Control and Prevention Agency (KDCA) and Kyungpook National University, Republic of Korea. The tool automatically assigns genotypes to clade 2.3.4.4b H5 avian influenza viruses detected in Asia since 2021 using a newly established genotype nomenclature system.</p>
 <p>GenoFLU-Asia uses BLAST-based sequence comparisons to assign each genomic segment to a segment group and determines the viral genotype based on the resulting eight-segment constellation. The tool supports batch analysis of multiple viruses provided in FASTA format and compiles all assignment results into a single Excel workbook. It thereby provides a consistent and efficient approach to genotype assignment and genomic surveillance of clade 2.3.4.4b H5 viruses across Asia.</p><p>The software and reference dataset have separate version numbers. The reference dataset dated <strong>2026-12-29</strong> contains 160 genotype definitions and 580 reference sequences. See the <a href="updates.html">update history</a> for changes to genotype names and minor-to-major reclassifications.</p></div></section>
-<!-- README_REFERENCE_START --><div class="docpage reference-docs"><div class="docbody"><section id="reference-database-structure"><h2>Reference Database Structure</h2>
+<!-- README_REFERENCE_START --><div class="docpage reference-docs"><div class="docbody">
+<section id="validation-of-genotype-assignments">
+<h2>Validation of genotype assignments</h2>
+<p>The study compared automated genotype assignments with manually curated classifications based on phylogenetic analysis.</p>
+<ul>
+  <li><strong>Development dataset.</strong> With the original reference dataset, GenoFLU-Asia matched the phylogenetic classifications for all 1,700 viruses (100%).</li>
+  <li><strong>Additional viruses.</strong> Using the same reference dataset, GenoFLU-Asia assigned 636 of 768 additional viruses (82.8%) to previously defined genotypes. The remaining 132 (17.2%) were unassigned.</li>
+  <li><strong>Combined dataset.</strong> After the reference update, automated assignments matched the phylogenetic classifications for all 2,468 viruses (100%).</li>
+</ul>
+<p>Both groups of viruses contributed to the updated classification, so the final comparison measures internal concordance.</p>
+</section>
+<section id="reference-database-structure"><h2>Reference Database Structure</h2>
 <p>GenoFLU-Asia follows the reference-sequence and genotype-definition approach described in <a href="https://github.com/USDA-VS/GenoFLU#-reference-database-structure">GenoFLU</a>.</p>
 <pre><code>dependencies/
 ├── asia_fastas/
