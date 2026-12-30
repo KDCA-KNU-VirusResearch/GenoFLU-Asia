@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite this software repository and the version or commit used. The GenoFLU-Asia study citation is not yet available; see README for the upstream publication."
+message: "Please cite GenoFLU-Asia release v2.0 and report both the software version (v1.0) and the reference dataset version (v2.0)."
 type: software
 title: "GenoFLU-Asia"
 authors:
@@ -19,10 +19,9 @@ authors:
     given-names: "Jung-Hoon"
     affiliation: "Laboratory of Veterinary Microbiology, College of Veterinary Medicine, Kyungpook National University, Daegu, Republic of Korea"
     email: "Junghoon.kwon@knu.ac.kr"
-abstract: "GenoFLU-Asia is a BLAST-based tool for standardized genotype assignment of clade 2.3.4.4b H5 avian influenza viruses in Asia. It uses Asia-specific reference sequences and eight-segment genotype definitions, supports batch FASTA analysis, and reports assignments in an Excel workbook. Correspondence: Jung-Hoon Kwon (Junghoon.kwon@knu.ac.kr)."
-date-released: "2026-12-10"
+abstract: "GenoFLU-Asia is a BLAST-based tool for standardized genotype assignment of clade 2.3.4.4b H5 avian influenza viruses in Asia. Release v2.0 combines GenoFLU-Asia software v1.0 with reference dataset v2.0, which contains 160 genotype definitions and 580 reference sequences. The software supports batch FASTA analysis and reports genotype assignments in an Excel workbook. Correspondence: Jung-Hoon Kwon (Junghoon.kwon@knu.ac.kr)."
+date-released: "2026-12-30"
 repository-code: "https://github.com/KDCA-KNU-VirusResearch/GenoFLU-Asia"
 url: "https://kdca-knu-virusresearch.github.io/GenoFLU-Asia/"
 license: GPL-3.0-only
-version: "1.0"
-doi: "10.5281/zenodo.25038343"
+version: "2.0"
